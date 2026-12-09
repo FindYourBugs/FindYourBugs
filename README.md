@@ -3,7 +3,7 @@
 # Shrikant Shinde
 ### [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F6FED&center=true&vCenter=true&width=600&lines=Offensive+Security)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-findyourbugs.github.io-2F6FED?style=flat-square)](https://findyourbugs.github.io/shrikant-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-findyourbugs.vercel.app-FF2A36?style=flat-square)](https://findyourbugs.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shrikant--shinde-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shrikant-shinde-194890202)
 [![Medium](https://img.shields.io/badge/Medium-@findyourbugs-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@findyourbugs)
 [![Email](https://img.shields.io/badge/Email-shinde.shrikant1604-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shinde.shrikant1604@gmail.com)
@@ -47,7 +47,7 @@ Active on Bugcrowd and independent vulnerability disclosure, testing public prog
 
 ## Certifications
 
-**CPTE** · **CISEH** · **Red Team Operations** (InfosecTrain) · **Practical Ethical Hacking** & **PMAT** (TCM Security) · **CHFI** (EC-Council) · **Android Pentesting 101** · **Cyber Threat Intelligence 101** (arcX)
+**CPTE** · **CISEH** · **Red Team Operations** (InfosecTrain) · **Practical Ethical Hacking** & **PMAT** (TCM Security) · **CHFI** (EC-Council, 2023–2026, expired) · **Android Pentesting 101** · **Cyber Threat Intelligence 101** (arcX)
 
 <p align="center">
 <a href="https://findyourbugs.vercel.app/certifications"><img src="https://img.shields.io/badge/View%20all%20certifications-%E2%86%92-FF2A36?style=for-the-badge&labelColor=000000"></a>
