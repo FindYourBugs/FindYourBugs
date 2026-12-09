@@ -28,15 +28,11 @@ Currently building toward freelance VAPT work and bug bounty, on top of hands-on
 
 ## Bug Bounty
 
-Active on Bugcrowd and independent vulnerability disclosure, testing public programs including `nasa.gov`.
+Active on Bugcrowd and independent vulnerability disclosure, testing public programs including `nasa.gov`. Findings include Broken Access Control on nasa.gov, an IDOR in GLOBE ADAT (both Bugcrowd, closed as duplicate) and a Hall of Fame from Shyam Sales for privilege escalation (Jan 2022).
 
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/bugbounty-nasa-broken-access-control.jpg"><img src="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/bugbounty-nasa-broken-access-control.jpg" width="260"></a><br><sub><b>nasa.gov — Broken Access Control</b></sub><br><sub>Bugcrowd, closed as duplicate</sub></td>
-<td align="center" width="33%"><a href="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/bugbounty-globe-adat-idor.jpg"><img src="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/bugbounty-globe-adat-idor.jpg" width="260"></a><br><sub><b>GLOBE ADAT — IDOR</b></sub><br><sub>Bugcrowd, closed as duplicate</sub></td>
-<td align="center" width="33%"><a href="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/customer-satisfaction-shyam-sales-hof.jpg"><img src="https://raw.githubusercontent.com/FindYourBugs/FindYourBugs/master/assets/customer-satisfaction-shyam-sales-hof.jpg" width="260"></a><br><sub><b>Shyam Sales — Hall of Fame</b></sub><br><sub>Privilege Escalation, Jan 2022</sub></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://findyourbugs.vercel.app/bug-bounty"><img src="https://img.shields.io/badge/View%20bug%20bounty%20%26%20disclosures-%E2%86%92-39FF8F?style=for-the-badge&labelColor=0c1110"></a>
+</p>
 
 ## What I test
 
@@ -68,20 +64,11 @@ Active on Bugcrowd and independent vulnerability disclosure, testing public prog
 
 ## Customer Satisfaction
 
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/2026-06-13%2002_00_57-badge_render_fix%20-%20File%20Explorer.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/2026-06-13%2002_00_57-badge_render_fix%20-%20File%20Explorer.png" width="170"></a><br><sub><b>VAPT Client Satisfaction</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/g.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/g.png" width="170"></a><br><sub><b>VAPT Client Satisfaction</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/r.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/r.png" width="170"></a><br><sub><b>VAPT Client Satisfaction</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/Certificate_Shrikant%20Shinde.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/Certificate_Shrikant%20Shinde.png" width="170"></a><br><sub><b>Certificate of Appreciation</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/letter.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/customer-satisfaction/letter.png" width="170"></a><br><sub><b>Appreciation Letter</b></sub></td>
-<td width="25%"></td>
-<td width="25%"></td>
-<td width="25%"></td>
-</tr>
-</table>
+Appreciation from VAPT clients (AWS VAPT retest closure, project completion feedback) and from DoT, SPPU × Transcendental Technologies for mentoring a DFIR bootcamp.
+
+<p align="center">
+<a href="https://findyourbugs.vercel.app/customer-satisfaction"><img src="https://img.shields.io/badge/View%20client%20feedback-%E2%86%92-39FF8F?style=for-the-badge&labelColor=0c1110"></a>
+</p>
 
 ## Achievements — Badges
 
