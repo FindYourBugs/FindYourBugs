@@ -31,7 +31,7 @@ Currently building toward freelance VAPT work and bug bounty, on top of hands-on
 Active on Bugcrowd and independent vulnerability disclosure, testing public programs including `nasa.gov`. Findings include Broken Access Control on nasa.gov, an IDOR in GLOBE ADAT (both Bugcrowd, closed as duplicate) and a Hall of Fame from Shyam Sales for privilege escalation (Jan 2022).
 
 <p align="center">
-<a href="https://findyourbugs.vercel.app/bug-bounty"><img src="https://img.shields.io/badge/View%20bug%20bounty%20%26%20disclosures-%E2%86%92-39FF8F?style=for-the-badge&labelColor=0c1110"></a>
+<a href="https://findyourbugs.vercel.app/bug-bounty"><img src="https://img.shields.io/badge/View%20bug%20bounty%20%26%20disclosures-%E2%86%92-FF2A36?style=for-the-badge&labelColor=000000"></a>
 </p>
 
 ## What I test
@@ -47,27 +47,18 @@ Active on Bugcrowd and independent vulnerability disclosure, testing public prog
 
 ## Certifications
 
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/CISEH.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/CISEH.png" width="170"></a><br><sub><b>Ethical Hacking Certified</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/CPTE.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/CPTE.png" width="170"></a><br><sub><b>Certified Penetration Tester Expert</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/UC-364a2adc-234e-440d-9753-f0f49a6eb2b2.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/UC-364a2adc-234e-440d-9753-f0f49a6eb2b2.png" width="170"></a><br><sub><b>Android Pentesting 101</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/certificate.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/certificate.png" width="170"></a><br><sub><b>Cyber Threat Intelligence 101</b></sub></td>
-</tr>
-<tr>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/chfi.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/chfi.png" width="170"></a><br><sub><b>Computer Hacking Forensic Investigator</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/redteam.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/redteam.png" width="170"></a><br><sub><b>Red Team Operations</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/peh.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/peh.png" width="170"></a><br><sub><b>Practical Ethical Hacking</b></sub></td>
-<td align="center" width="25%"><a href="https://findyourbugs.github.io/shrikant-portfolio/certificates/pmat.png"><img src="https://findyourbugs.github.io/shrikant-portfolio/certificates/pmat.png" width="170"></a><br><sub><b>Practical Malware Analysis Triage</b></sub></td>
-</tr>
-</table>
+**CPTE** · **CISEH** · **Red Team Operations** (InfosecTrain) · **Practical Ethical Hacking** & **PMAT** (TCM Security) · **CHFI** (EC-Council) · **Android Pentesting 101** · **Cyber Threat Intelligence 101** (arcX)
+
+<p align="center">
+<a href="https://findyourbugs.vercel.app/certifications"><img src="https://img.shields.io/badge/View%20all%20certifications-%E2%86%92-FF2A36?style=for-the-badge&labelColor=000000"></a>
+</p>
 
 ## Customer Satisfaction
 
 Appreciation from VAPT clients (AWS VAPT retest closure, project completion feedback) and from DoT, SPPU × Transcendental Technologies for mentoring a DFIR bootcamp.
 
 <p align="center">
-<a href="https://findyourbugs.vercel.app/customer-satisfaction"><img src="https://img.shields.io/badge/View%20client%20feedback-%E2%86%92-39FF8F?style=for-the-badge&labelColor=0c1110"></a>
+<a href="https://findyourbugs.vercel.app/customer-satisfaction"><img src="https://img.shields.io/badge/View%20client%20feedback-%E2%86%92-FF2A36?style=for-the-badge&labelColor=000000"></a>
 </p>
 
 ## Achievements — Badges
@@ -82,7 +73,7 @@ Appreciation from VAPT clients (AWS VAPT retest closure, project completion feed
 33 Hack The Box machines (2 Insane · 3 Hard · 10 Medium · 18 Easy), HTB Pro Labs, BugThrive Labs, TryHackMe and Google Cloud Skills Boost badges.
 
 <p align="center">
-<a href="https://findyourbugs.vercel.app/achievements"><img src="https://img.shields.io/badge/View%20all%20achievements%20%26%20badges-%E2%86%92-39FF8F?style=for-the-badge&labelColor=0c1110"></a>
+<a href="https://findyourbugs.vercel.app/achievements"><img src="https://img.shields.io/badge/View%20all%20achievements%20%26%20badges-%E2%86%92-FF2A36?style=for-the-badge&labelColor=000000"></a>
 </p>
 
 ## Projects
