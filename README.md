@@ -5,6 +5,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-findyourbugs.vercel.app-FF2A36?style=flat-square)](https://findyourbugs.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shrikant--shinde-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shrikant-shinde-194890202)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Shrikant9656-F26822?style=flat-square&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/Shrikant9656)
 [![Medium](https://img.shields.io/badge/Medium-@findyourbugs-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@findyourbugs)
 [![Email](https://img.shields.io/badge/Email-shinde.shrikant1604-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shinde.shrikant1604@gmail.com)
 
